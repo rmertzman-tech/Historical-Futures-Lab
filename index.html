@@ -1712,14 +1712,26 @@ function backToSelection() {
         currentChart.destroy();
         currentChart = null;
     }
-}// Make functions globally accessible for onclick handlers
+}
+
+// ==========================================
+// GLOBAL SCOPE FIX - Make functions accessible to onclick handlers
+// ==========================================
 window.showCaseSelection = showCaseSelection;
 window.loadCase = loadCase;
-window.backToSelection = backToSelection;
+window.displayCase = displayCase;
 window.runSimulation = runSimulation;
 window.revealActualOutcome = revealActualOutcome;
 window.showDiscussionQuestions = showDiscussionQuestions;
 window.updateChart = updateChart;
+window.backToSelection = backToSelection;
+
+console.log("Historical Futures Lab - All functions loaded and globally accessible");
+console.log("Available functions:", {
+    showCaseSelection: typeof window.showCaseSelection,
+    loadCase: typeof window.loadCase,
+    runSimulation: typeof window.runSimulation
+});
 </script>
 
 </body>
