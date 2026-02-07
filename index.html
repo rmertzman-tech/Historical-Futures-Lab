@@ -1712,7 +1712,14 @@ function backToSelection() {
         currentChart.destroy();
         currentChart = null;
     }
-}
+}// Make functions globally accessible for onclick handlers
+window.showCaseSelection = showCaseSelection;
+window.loadCase = loadCase;
+window.backToSelection = backToSelection;
+window.runSimulation = runSimulation;
+window.revealActualOutcome = revealActualOutcome;
+window.showDiscussionQuestions = showDiscussionQuestions;
+window.updateChart = updateChart;
 </script>
 
 </body>
